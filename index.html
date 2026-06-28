@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculater | UbaidUrRehman</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.2/math.min.js"></script>
+</head>
+<body>
+
+    <!-- Rain Effect -->
+    <div class="rain-container" id="rain"></div>
+
+    <!-- Background Overlay -->
+    <div class="bg-overlay"></div>
+
+    <!-- Calculator -->
+    <div class="calculator-container">
+
+        <div class="brand">
+            <h1>Scientific Calculater</h1>
+            <span>Designed By UbaidUrRehman</span>
+        </div>
+
+        <div class="display-section">
+            <div class="history" id="history"></div>
+            <input type="text" id="display" readonly>
+        </div>
+
+        <div class="buttons">
+
+            <!-- Row 1 -->
+            <button class="func" onclick="clearDisplay()">AC</button>
+            <button class="func" onclick="deleteLast()">DEL</button>
+            <button class="func" onclick="appendValue('(')">(</button>
+            <button class="func" onclick="appendValue(')')">)</button>
+            <button class="operator" onclick="appendValue('/')">÷</button>
+
+            <!-- Row 2 -->
+            <button onclick="appendFunction('sin(')">sin</button>
+            <button onclick="appendFunction('cos(')">cos</button>
+            <button onclick="appendFunction('tan(')">tan</button>
+            <button onclick="appendFunction('log(')">log</button>
+            <button class="operator" onclick="appendValue('*')">×</button>
+
+            <!-- Row 3 -->
+            <button onclick="appendFunction('sqrt(')">√</button>
+            <button onclick="appendValue('^')">xʸ</button>
+            <button onclick="appendValue('pi')">π</button>
+            <button onclick="appendValue('e')">e</button>
+            <button class="operator" onclick="appendValue('-')">−</button>
+
+            <!-- Row 4 -->
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button onclick="appendValue('%')">%</button>
+            <button class="operator" onclick="appendValue('+')">+</button>
+
+            <!-- Row 5 -->
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button onclick="appendValue('!')">n!</button>
+            <button class="equal-btn" rowspan="2" onclick="calculate()">=</button>
+
+            <!-- Row 6 -->
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button onclick="appendValue('00')">00</button>
+
+            <!-- Row 7 -->
+            <button class="zero" onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('.')">.</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
